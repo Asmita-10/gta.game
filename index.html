@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rockstar Game</title>
+    <link rel="stylesheet" href="game.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="p1">
+        <img src="game.jpeg" alt="">
+        <div class="nav">
+            <div class="left">
+                <svg class="svg" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="_1ffvzhu3" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="_1ffvzhu4" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                </svg>
+            </div>
+            <div class="mid">
+                <p class="game">Games                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" class="foundry_v1yii71 foundry_v1yii74 foundry_uaq1gwi" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M5.293 8.293a1 1 0 0 1 1.414 0L12 13.586l5.293-5.293a1 1 0 1 1 1.414 1.414l-6 6a1 1 0 0 1-1.414 0l-6-6a1 1 0 0 1 0-1.414" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                </p>
+                <p>Newswire</p>
+                <p>Videos</p>
+                <p>Downloads</p>
+                <p>StoreExternal</p>
+                <p>Support</p>
+            </div>
+            <div class="right">
+                <button>
+                    <p>Get Launcher</p>
+                </button>
+                <div class="icon">
+                    <i class="fa-light fa-magnifying-glass"></i>
+                    <i class="fa-light fa-user"></i>
+                </div>
+            </div>
+        </div>
+        <div class="hero">
+            <div class="vi"><img
+                    src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/vH3cmDeyYwZAfOSRrFzF7/a647ee83433be34607363ef254639604/vH3cmDeyYwZAfOSRrFzF7.svg"
+                    class="_1nrpitn1 _1ccl7bjk" alt="Grand Theft Auto 6 logo." loading="eager" decoding="async"
+                    width="240" height="177" style="--_1nrpitn0: 1.3559322033898304; aspect-ratio: 240 / 177;">
+            </div>
+            <div class="s1">
+                <h4>GRAND THEFT AUTO VI</h4>
+                <h1>Trailer 2</h1>
+            </div>
+            <div class="s2">
+                <button class="wt"><i class="fa-solid fa-play"></i>
+                    <p>Watch Trailer</p>
+                </button>
+                <button class="el">
+                    <p>Explore Leonida</p>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="p2">
+        <div class="lbox">
+            <div class="gta">
+                <div class="gta_img">
+                    <img src="https://i.pinimg.com/736x/48/bf/c3/48bfc35daf39d6b97519e1a8f596b338.jpg" alt="">
+
+                </div>
+            </div>
+            <div class="l-box-t">
+                <h4>GRAND THEFT AUTO VI</h4>
+                <h1>Grand Theft Auto VI is <br>
+                    Now Set to Launch <br>
+                    November 19,2026</h1>
+            </div>
+        </div>
+        <div class="rbox">
+            <div class="r1">
+                <div class="r1_box">
+                    <img src="https://i.pinimg.com/736x/48/bf/c3/48bfc35daf39d6b97519e1a8f596b338.jpg" alt="">
+                </div>
+                <div class="r1_text">
+                    <h4>GTA ONLINE</h4>
+                    <h2>Bikers Earn Double on <br> Counterfeit Cash and <br> Completing Street...</h2>
+                    <h5><span>February 19,2026</span></h5>
+                </div>
+            </div>
+            <div class="r2">
+                <div class="r2_box">
+                    <img src="https://i.pinimg.com/736x/48/bf/c3/48bfc35daf39d6b97519e1a8f596b338.jpg" alt="">
+
+                </div>
+                <div class="r2_text">
+                    <h4>GTA ONLINE</h4>
+                    <h2>Cozy up in the new Grotti<br> Itali Classic</h2>
+                    <h5><span>February 12,2026</span></h5>
+                </div>
+            </div>
+            <div class="r3">
+                <div class="r3_box">
+                    <img src="2.jpeg" alt="">
+                </div>
+                <div class="r3_text">
+                    <h4>GTA ONLINE</h4>
+                    <h2>Get a Free <br> Dewbauchee <br>Champion Supercar... </h2>
+                    <h5><span>February 5,2026</span></h5>
+                </div>
+            </div>
+            <div class="r4">
+                <div class="r4_box">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/75949277o5977k/0e8cfff3e1b55e71a6f514df01b784d17b831cf4.jpg?im=Resize,width=600"
+                        loading="lazy">
+                </div>
+                <div class="r4_text">
+                    <h4>RED DEAD ONLINE</h4>
+                    <h2>Crime Pays in Red<br>Dead Online with <br>Triple Rewards on...</h2>
+                    <h5><span>February 3,2026</span></h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="p3">
+        
+        <video loop muted autoplay src="from-main-klickpin-cf-pinterest-video-5tbumisem_JUdbXKfQ.m4v" width="100%" height="100%"></video>
+    </div>
+    <div class="p4">
+        <div class="box-heading">
+            <div class="heading-top">
+                <div class="heading-left">
+                    <h1>Rockstar
+                        <br> Propaganda</h1>
+                </div>
+                <div class="heading-right">
+                    <h2>Subscribe to the Newsletter</h2>
+                    <p>Sign up for our email newsletter to get the latest game <br>
+                         announcements, updates on special events and offers, <br>
+                         and more from Rockstar Games and our affiliates. <br></p>
+                         <button><h4>Subscribe Now</h4></button>
+                </div>
+            </div>
+            <div class="heading-bottom">
+                <img src="Image.png" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="p5">
+        <div class="center">
+            <div class="center-top">
+                <svg class="svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="_1ffvzhu3" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="_1ffvzhu4" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                </svg>
+                <h1>Support</h1>
+            </div>
+            <div class="text">
+                <p>Get help with issues, browse common solutions, </p>
+                 <p>   view service status updates, and more.</p>
+            </div>
+            <button><h3>Get Support</h3></button>
+        </div>
+        <div class="center-bottom">
+            <div class="bottom-left">
+                <p>Contact</p>
+                <p>Careers</p>
+                <p>Community Resources</p>
+                <p>Subscribe</p>
+            </div>
+            <div class="bottom-right">
+                <path fill="currentColor" d="M2.725 9.088h3.637c.132-2.203.741-4.33 1.768-6.175a7.34 7.34 0 0 0-5.405 6.175M10 3.348c-1.028 1.658-1.658 3.646-1.802 5.74h3.604c-.144-2.094-.774-4.082-1.802-5.74m1.802 7.572H8.198c.144 2.094.774 4.082 1.802 5.74 1.028-1.658 1.658-3.646 1.802-5.74M8.13 17.095c-1.027-1.844-1.636-3.972-1.768-6.175H2.725a7.34 7.34 0 0 0 5.405 6.175m3.74 0c1.027-1.844 1.636-3.972 1.768-6.175h3.637a7.34 7.34 0 0 1-5.405 6.175m5.405-8.007h-3.637c-.133-2.203-.741-4.33-1.768-6.175a7.34 7.34 0 0 1 5.405 6.175m-16.44.916a9.164 9.164 0 1 1 18.33 0 9.164 9.164 0 0 1-18.33 0" fill-rule="evenodd" clip-rule="evenodd"></path>
+                <p class="eng">English 
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" class="foundry_v1yii71 foundry_v1yii74 foundry_uaq1gwi" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M5.293 8.293a1 1 0 0 1 1.414 0L12 13.586l5.293-5.293a1 1 0 1 1 1.414 1.414l-6 6a1 1 0 0 1-1.414 0l-6-6a1 1 0 0 1 0-1.414" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+            </p>
+            </div>
+        </div>
+    </div>
+    <div class="p6">
+        <div class="black"></div>
+        <div class="icons">
+
+        </div>
+        <div class="left-lines">
+            <p>Corporate</p>
+            <p>Privacy</p>
+            <p>Cookie Settings</p>
+            <p>Cookie Policy</p>
+            <p>Legal</p>
+            <p>Do Not Sell or Share My Personal Information</p>
+        </div>
+        <div class="footer">
+            <div class="left"><p>Rockstar Games</p></div>
+            <div class="middle">
+                <p>New York</p>
+                <p>London</p>
+                <p>Paris</p>
+                <p>Bogotá</p>
+            </div>
+            <div class="right">MCMXCVIII</div>
+        </div>
+    </div>
+</body>
+
+</html>
