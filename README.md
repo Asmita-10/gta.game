@@ -17,7 +17,7 @@ Check out the interface and animations in action:
 ## 🛠️ Tech Stack
 
 * **Markup:** HTML5 (Semantic structure for complex UI components)
-* **Styling:** CSS3 (Advanced **Flexbox** and **CSS Grid** for the HUD layout)
+* **Styling:** CSS3 (Advanced **Flexbox** and **CSS Grid** )
 * **Animations:** CSS `@keyframes` (For the "Wasted" screen and menu transitions)
 * **Fonts:** Custom "Pricedown" and "Chalet" style web-fonts via `@font-face`
 * **Icons:** FontAwesome / Custom SVG sprites for map blips
@@ -27,7 +27,7 @@ Check out the interface and animations in action:
 ## 🚀 Key Features (HTML/CSS Edition)
 
 * **Dynamic HUD:** A recreation of the mini-map, health/armor bars, and weapon wheel using absolute positioning.
-* **Interactive Map Grid:** A large-scale map built with **CSS Grid** that allows for a "zoom-in" effect using CSS transforms.
+* **Interactive Map Grid:** A large-scale map built with **CSS Grid** using CSS transforms.
 * **Iconic "Wasted" Screen:** A full-screen overlay triggered by CSS hover/active states with the classic grayscale filter.
 * **Responsive Menu:** A sidebar navigation inspired by the Rockstar Social Club and the in-game pause menu.
 * **Custom Scrollbars & Overlays:** Themed scrollbars and glassmorphism effects to match the high-end game UI.
